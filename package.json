@@ -1,0 +1,14 @@
+{
+  "name": "github-actions-matrix-build",
+  "version": "1.0.0",
+  "description": "Multi-platform matrix build demonstration with GitHub Actions",
+  "keywords": [
+    "github-actions",
+    "matrix-build",
+    "ci-cd",
+    "devops",
+    "automation"
+  ],
+  "author": "Sathish Kesavan <24f1000011@ds.study.iitm.ac.in>",
+  "license": "MIT"
+}
